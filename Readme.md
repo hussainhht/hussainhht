@@ -46,7 +46,6 @@ A full-stack fintech and payments project built as a multi-package system rather
 - Work around payments, refunds, settlement, events, and webhooks
 - Authentication, merchant configuration, database migrations, testing, and containerized development
 
-> This project represents the direction I currently enjoy most: larger backend systems with multiple moving parts and stronger correctness requirements.
 
 ---
 
