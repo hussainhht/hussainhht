@@ -1,16 +1,20 @@
 <div align="center">
 
-# Hussain Ali
+# Hussain Ali Hassan
 
-### Computer Science Student · Full-Stack & Systems Developer
+**THE CRIMSON ARCHITECT**
 
-**I build software end to end — from APIs, databases, payments, and real-time systems to algorithms, developer tools, machine learning, and 3D experiences.**
+### Full-Stack Developer · Applied AI · Computer Science
 
-[![GitHub](https://img.shields.io/badge/GitHub-hussainhht-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/hussainhht)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hussainhht-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hussainhht/)
-[![Email](https://img.shields.io/badge/Email-h.anwdry%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:h.anwdry@gmail.com)
+Bahrain 🇧🇭 · University of Bahrain · Reboot01
 
-[Featured Work](#featured-work) · [Toolbox](#toolbox) · [More Projects](#more-projects) · [Connect](#connect)
+Building intelligent applications, reliable backend systems, and interactive digital experiences.
+
+[![Portfolio](https://img.shields.io/badge/Explore%20my%20portfolio-C1121F?style=for-the-badge&logo=githubpages&logoColor=white)](https://hussainhht.github.io/HHT/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hussainhht/)
+[![Email](https://img.shields.io/badge/Email-24242B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:h.anwdry@gmail.com)
+
+[Featured Projects](#featured-projects) · [Technical Skills](#technical-skills) · [More Work](#more-work) · [Education](#education)
 
 </div>
 
@@ -18,233 +22,100 @@
 
 ## About Me
 
-I'm Hussain, a Computer Science student who enjoys building complete systems and understanding what happens underneath the interface.
+I'm a Computer Science student at the **University of Bahrain** and a software developer training at **Reboot01 Bahrain**.
 
-I work across **backend engineering, full-stack development, systems programming, algorithms, real-time communication, and interactive applications**.
+I enjoy taking a problem from idea to implementation: designing the architecture, modeling the data, building the backend, developing the interface, and testing how the entire system behaves.
 
-I especially enjoy projects that force me to think about architecture, data integrity, concurrency, security, performance, and user experience together.
+My current focus is **applied AI engineering, full-stack development, and software architecture**, with a strong interest in systems programming, algorithms, concurrency, and real-time applications.
 
-- 🔭 Building deeper experience in **backend architecture, fintech systems, and developer tooling**
-- ⚙️ Comfortable working with **Go, TypeScript, JavaScript, Rust, SQL, and C**
-- 🧠 Interested in **algorithms, networking, concurrency, systems, and software architecture**
-- 🎮 I also build **games, visualizations, machine-learning experiments, and 3D experiences**
-- 🚀 My goal is to keep building harder systems and grow into an engineer capable of taking products from idea to reliable implementation
+I care about building things that work, understanding why they work, and improving them when they don't.
 
----
+## Featured Projects
 
-# Featured Work
+### Applied AI & Data Engineering
 
-## 01 · [FilsPay](https://github.com/hussainhht/fils-pay)
+| [Procurely](https://github.com/hussainhht/Procurely) | [Guidely](https://github.com/hussainhht/Guidely) |
+| :--- | :--- |
+| [![Procurely conversational procurement analytics](https://raw.githubusercontent.com/hussainhht/Procurely/main/docs/screenshots/workspace.png)](https://github.com/hussainhht/Procurely) | [![Guidely answer with citations](https://raw.githubusercontent.com/hussainhht/Guidely/main/docs/phase-06/answer.png)](https://github.com/hussainhht/Guidely) |
+| **AI-powered procurement analytics** | **Enterprise RAG knowledge assistant** |
+| An independent AI engineering assessment prototype that turns natural-language questions into validated, read-only database queries with traceable evidence. | A knowledge assistant that combines lexical, dense, and sparse retrieval to answer questions with inspectable source citations. |
+| Python · FastAPI · LangGraph · MongoDB · Gemini · React | Python · FastAPI · ChromaDB · BGE-M3 · React · Ollama |
+| **346,018** procurement records · **62** passing selected offline tests | **386** active synthetic documents · **91.7%** held-out Retrieval@3 (132 answerable questions) |
+| [Explore repository →](https://github.com/hussainhht/Procurely) | [Explore repository →](https://github.com/hussainhht/Guidely) |
 
-A full-stack fintech and payments project built as a multi-package system rather than a single application.
+### Full-Stack & Systems Engineering
 
-**React · TypeScript · Fastify · PostgreSQL · Docker**
+**[Spatial Network](https://github.com/hussainhht/Spacial-Network)** — Real-time social platform · Team Lead
 
-- React/Vite web application backed by a TypeScript/Fastify API
-- PostgreSQL-backed merchant and payment workflows
-- Shared packages for money, events, and domain logic
-- Work around payments, refunds, settlement, events, and webhooks
-- Authentication, merchant configuration, database migrations, testing, and containerized development
+Led a four-person team building a privacy-aware social network with groups, events, messaging, notifications, and a persistent 3D solar-system interface. My work focused on transactional group membership, authorization, invitations, events, the planet theme layer, and integration.
 
+`Go` · `Next.js` · `TypeScript` · `SQLite` · `WebSockets` · `Three.js`
 
----
+[Explore repository](https://github.com/hussainhht/Spacial-Network) · [Try the demo](https://hussainhht.github.io/Spacial-Network/)
 
-## 02 · [Spacial Network](https://github.com/hussainhht/Spacial-Network)
+**[FilsPay](https://github.com/hussainhht/fils-pay)** — Fintech & payment systems
 
-A social platform combining privacy-aware communities with an interactive space-themed interface.
+A multi-package payment-system project exploring merchant workflows, payment and refund lifecycles, settlement, webhooks, authentication, and relational data integrity.
 
-**Go · Next.js · React · TypeScript · SQLite · WebSocket · Three.js · Docker**
+`TypeScript` · `React` · `Fastify` · `PostgreSQL` · `Docker`
 
-- Public and private groups
-- Invitation and approval-based membership workflows
-- Events and RSVP systems
-- Private and group messaging
-- Real-time notifications
-- Persistent interactive 3D environment
-- Backend authorization and transactional membership operations
+**[HHT.js](https://github.com/hussainhht/HHT.js)** — Frontend framework internals
 
-**My role:** Team lead, with primary ownership of groups/events, space visuals, settings, and cross-feature integration.
+A lightweight, zero-dependency JavaScript UI framework with declarative components, a virtual DOM, client-side routing, state management, and an event bus.
 
----
+`JavaScript` · `Virtual DOM` · `Routing` · `State Management`
 
-## 03 · [HHT.js](https://github.com/hussainhht/HHT.js)
+**[GridDominion](https://github.com/hussainhht/GridDominion)** — Algorithms & systems programming
 
-A lightweight **zero-dependency JavaScript UI framework** built to explore how frontend frameworks work internally.
+A competitive Rust bot that evaluates territory and legal placements using multi-source BFS, Manhattan distance, and heuristic search, with an SDL2 replay visualizer.
 
-**JavaScript · Virtual DOM · Routing · State Management · Event System**
+`Rust` · `BFS` · `Spatial Algorithms` · `SDL2`
 
-- Declarative component model
-- Virtual DOM rendering
-- Client-side routing
-- State getters and setters
-- Centralized event bus
-- No external runtime dependencies
+## Technical Skills
 
-Instead of only using frontend frameworks, this project explores the primitives behind them by implementing them directly.
+| Area | Tools & concepts |
+| :--- | :--- |
+| **Languages** | Go · Python · TypeScript · JavaScript · Rust · Java · C · Kotlin · SQL |
+| **Applied AI** | RAG · LLM agents · Hybrid retrieval · Embeddings · Citation validation · Evaluation · LangGraph · Ollama · Gemini |
+| **Backend** | FastAPI · Fastify · REST APIs · WebSockets · Authentication · Concurrency |
+| **Frontend** | React · Next.js · Astro · Vite · HTML/CSS · Three.js |
+| **Data & infrastructure** | PostgreSQL · MongoDB · SQLite · MySQL · ChromaDB · Docker · Git · Linux |
+| **Engineering practices** | Data modeling · Testing · Debugging · API design · Performance · Team collaboration |
 
----
+## More Work
 
-## 04 · [The Other Me](https://github.com/hussainhht/Past-Future)
+| Project | What it explores |
+| :--- | :--- |
+| [Real-Time Forum](https://github.com/hussainhht/real-time-forum) | Go web application with persistent messaging, live presence, and WebSocket communication. |
+| [The Other Me](https://github.com/hussainhht/Past-Future) | Two-player sci-fi puzzle adventure, with linked timelines and LAN multiplayer, built with Godot. |
+| [Devil Patrick](https://github.com/hussainhht/Devil-Patrick) | 3D browser game and academic experiment in autonomous AI-agent development; I defined the experiment and AI agents built the game. [Play](https://hussainhht.github.io/Devil-Patrick/) |
+| [LocalBeat](https://github.com/hussainhht/LocalBeat) | Human-directed, AI-agent-built offline-first Android music player with Kotlin, Jetpack Compose, and Media3. |
+| [Finding Exoplanets](https://github.com/hussainhht/Finding-exoplanets) | Machine-learning classification using NASA Kepler data, pandas, and scikit-learn. |
+| [Reboot Guild Hall](https://github.com/hussainhht/Reboot-Guild-Hall) | Interactive Reboot01 dashboard and data visualizations using React and GraphQL. |
+| [Net-Cat](https://github.com/hussainhht/net-cat) | Concurrent TCP chat in Go. |
+| [Tetris Optimizer](https://github.com/hussainhht/tetris-optimizer) | Recursive search and backtracking for efficient tetromino packing. |
+| [ASCII Art Web](https://github.com/hussainhht/ascii-art-web) | Go-based ASCII-art generation and export web application. |
+| [HHT Portfolio](https://github.com/hussainhht/HHT) | Interactive, crimson-themed Astro portfolio with WebGL scenes and project case studies. |
 
-An asymmetric sci-fi co-op puzzle adventure created for the **Reboot CHECKPOINT Game Jam 2026**.
+[**Explore all repositories →**](https://github.com/hussainhht?tab=repositories)
 
-**Godot 4 · GDScript · Jolt 3D Physics · ENet · UDP**
+## Education
 
-Two versions of the same person explore the same facility **31 years apart**.
+- **University of Bahrain** — B.Sc. Computer Science, in progress.
+- **Reboot01 Bahrain** — Project-based software development training, in progress.
 
-Actions taken in the Past can change systems, environments, and paths available in the Future.
+## What I'm Exploring
 
-- Three playable 3D environments
-- Timeline-dependent puzzles
-- Interactive terminals and devices
-- Dialogue and DataPad systems
-- Environmental storytelling
-- Multiple narrative outcomes
-- LAN multiplayer implementation
-- Offline solo exploration mode for testing both timelines
-
-Built together with **Bader Alafoo**.
-
----
-
-## 05 · [GridDominion](https://github.com/hussainhht/GridDominion)
-
-A Rust bot for the Filler programming challenge that evaluates placements and competes for territory using spatial algorithms.
-
-**Rust · Multi-Source BFS · Manhattan Distance · SDL2 · Docker**
-
-- Parses live board and piece input
-- Generates legal placements
-- Uses **multi-source BFS** to estimate territory control
-- Uses Manhattan-distance transforms for spatial evaluation
-- Applies heuristic move selection for expansion and blocking
-- Includes an SDL2 replay visualizer
-- Includes match-recording and debugging tools
-- Uses Rust testing, Clippy, rustfmt, Cargo, and Docker
-
----
-
-## 06 · [Real-Time Forum](https://github.com/hussainhht/real-time-forum)
-
-A single-page forum built with Go and vanilla JavaScript, with live user presence and private messaging.
-
-**Go · SQLite · Gorilla WebSocket · JavaScript ES Modules · HTML/CSS**
-
-- HTTP/JSON authentication, posts, comments, and message history
-- WebSocket-based private messaging and presence
-- Messages persisted before delivery
-- Cursor-based message-history pagination
-- Unread-message indicators
-- Automatic WebSocket reconnection
-- Cookie-based sessions and bcrypt authentication
-- Built without a frontend framework or bundler
-
-**My contribution:** project foundations, registration validation, password hashing, message-history queries, initial messaging/WebSocket integration, and much of the chat UI/history behavior.
-
----
-
-# Toolbox
-
-## Languages
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-
-## Web, Data & Infrastructure
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
-
-## Areas I Enjoy
-
-`Backend Architecture` · `REST APIs` · `WebSockets` · `Concurrency` · `SQL & Data Modeling` · `Authentication` · `Payment Systems` · `Algorithms` · `Networking` · `Testing` · `Developer Tools` · `Interactive UI`
-
----
-
-# More Projects
-
-| Project | What it explores | Main Tech |
-| :--- | :--- | :--- |
-| [Finding Exoplanets](https://github.com/hussainhht/Finding-exoplanets) | NASA Kepler KOI classification using anomaly detection and supervised models | Python · scikit-learn · pandas |
-| [3D Limit Solver](https://github.com/hussainhht/3d-lim-in-solver) | Mathematical parsing and numerical limit solving | C |
-| [Reboot Guild Hall](https://github.com/hussainhht/Reboot-Guild-Hall) | Interactive Reboot01 profile dashboard and visualizations | React · GraphQL · SVG · Vite |
-| [Net-Cat](https://github.com/hussainhht/net-cat) | Concurrent terminal chat over raw TCP | Go · TCP · Goroutines · Mutexes |
-| [Tetris Optimizer](https://github.com/hussainhht/tetris-optimizer) | Packs tetrominoes into the smallest possible board using recursive search | Go · Backtracking |
-| [Research Publication Tracker](https://github.com/hussainhht/DATABASE-MANAGEMENT-SYSTEMS-05) | Relational data modeling, CRUD APIs, joins, aggregation, and reporting | Go · MySQL · SQL |
-| [REBOOT Fighting Game](https://github.com/hussainhht/make-your-game) | Browser game loop, combat systems, animation, hitboxes, stamina, and progression | JavaScript · Browser APIs |
-| [ASCII Art Web](https://github.com/hussainhht/ascii-art-web) | Web interface for ASCII-art generation and export | Go · HTML/CSS |
-
-[**→ Explore all repositories**](https://github.com/hussainhht?tab=repositories)
-
----
-
-# Engineering Mindset
-
-The part of software development I enjoy most is when a project stops being just a UI and starts becoming a **system**.
-
-I like thinking about questions such as:
-
-- Where should state live?
-- What happens when multiple operations modify the same state?
-- What must be persisted before an event is delivered?
-- Where should authorization rules be enforced?
-- How do you keep payments, memberships, messages, or game state consistent?
-- When should I use an abstraction, and when should I understand or build the primitive myself?
-- How do algorithms, networking, databases, backend architecture, and UI decisions meet in one working product?
-
-That's the direction I want my work to keep moving toward:
-
-**less demo code, more engineering.**
-
----
-
-# What I'm Exploring
-
-My recent work includes:
-
-- Payment and fintech architecture
-- Go backend systems
-- TypeScript service development
-- PostgreSQL and relational modeling
-- Rust systems programming
-- Graph and spatial algorithms
-- Multi-source BFS and heuristic search
-- Real-time communication
-- WebSocket architecture
-- Concurrency and shared-state synchronization
-- GraphQL integrations
-- Docker-based environments
-- Framework internals
-- Godot and multiplayer game development
-- Interactive visualization with Three.js, SDL2, and SVG
-
----
-
-# Connect
-
-I'm always open to interesting software projects, technical discussions, collaborations, and opportunities to learn by building.
-
-[![Email](https://img.shields.io/badge/Email-h.anwdry%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:h.anwdry@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hussain_Ali-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hussainhht/)
-[![GitHub](https://img.shields.io/badge/GitHub-hussainhht-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hussainhht)
+- Building AI systems with reliable retrieval, structured outputs, verifiable evidence, and meaningful evaluations.
+- Designing backend services that preserve data integrity, handle concurrent operations, and fail predictably.
+- Taking increasingly complex products from concept to implementation while making deliberate engineering decisions.
 
 ---
 
 <div align="center">
 
-### Build. Understand. Improve. Repeat.
+**Always building. Always evolving.**
+
+[Portfolio](https://hussainhht.github.io/HHT/) · [LinkedIn](https://www.linkedin.com/in/hussainhht/) · [Email](mailto:h.anwdry@gmail.com)
 
 </div>
